@@ -56,3 +56,4 @@ app.get("/webhook", (req, res) => {
 });
 
 app.listen(3000, () => console.log("🚀 Bot rodando na porta 3000"));
+""
